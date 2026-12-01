@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Краткосрочная терапия методом ДПДГ. Базовый уровень. Практик</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  .kst {
+    --terra:#B4532F; --terra2:#C9764B; --blue:#2368D6; --blue2:#4E8CEB;
+    --ink:#22252B; --muted:#5F6670; --line:#E4E7EC; --soft:#F5F6F8;
+    font-family:'Manrope',Arial,sans-serif; color:var(--ink); background:var(--soft);
+    line-height:1.5; font-size:16px; -webkit-font-smoothing:antialiased;
+  }
+  .kst * { box-sizing:border-box; }
+  .kst .page { max-width:920px; margin:0 auto; padding:28px 18px 48px; }
+  .kst .top {
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    margin-bottom:18px;
+  }
+  .kst .brand { display:flex; align-items:center; gap:12px; }
+  .kst .mark {
+    width:40px; height:40px; border-radius:13px; flex:none;
+    background:linear-gradient(160deg,#D08559,#B4532F 55%,#8E3F24);
+    box-shadow:0 10px 18px -12px rgba(142,63,36,.8);
+  }
+  .kst .brand b { display:block; font-family:'PT Serif',Georgia,serif; font-size:16px; letter-spacing:.01em; }
+  .kst .brand span { display:block; color:var(--muted); font-size:12.5px; margin-top:1px; }
+  .kst .pill {
+    font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--blue); background:#fff; border:1px solid var(--line); border-radius:999px;
+    padding:8px 14px;
+  }
+  .kst .hero {
+    position:relative; background:#fff; border:1px solid var(--line); border-radius:28px;
+    padding:34px 34px 28px; overflow:hidden;
+    box-shadow:0 24px 50px -44px rgba(35,104,214,.45);
+  }
+  .kst .hero:before {
+    content:""; position:absolute; right:-80px; top:-90px; width:280px; height:280px; border-radius:50%;
+    background:radial-gradient(circle, #E6EEFB 0%, rgba(230,238,251,0) 70%);
+  }
+  .kst .hero:after {
+    content:""; position:absolute; left:-60px; bottom:-100px; width:240px; height:240px; border-radius:50%;
+    background:radial-gradient(circle, #F8ECE5 0%, rgba(248,236,229,0) 70%);
+  }
+  .kst .hero .in { position:relative; z-index:1; }
+  .kst .eyebrow {
+    display:flex; align-items:center; gap:14px; color:var(--blue); font-weight:700;
+    letter-spacing:.2em; text-transform:uppercase; font-size:12px;
+  }
+  .kst .eyebrow:before, .kst .eyebrow:after { content:""; height:1px; background:var(--blue); opacity:.55; }
+  .kst .eyebrow:before { width:28px; } .kst .eyebrow:after { width:64px; }
+  .kst h1 {
+    font-family:'PT Serif',Georgia,serif; font-weight:700; text-transform:uppercase;
+    font-size:clamp(32px,5vw,52px); line-height:1.02; margin:16px 0 0; letter-spacing:.01em;
+    background:linear-gradient(180deg,#8E3F24 0%,#B4532F 48%,#C9764B 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .kst .sub {
+    margin:14px 0 0; font-family:'PT Serif',Georgia,serif; font-size:22px; color:var(--ink);
+  }
+  .kst .facts { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .kst .fact {
+    background:#FBFCFE; border:1px solid var(--line); border-radius:999px;
+    padding:8px 14px; font-weight:600; font-size:14px; color:#3A3F47;
+  }
+  .kst .fact i {
+    display:inline-grid; place-items:center; width:22px; height:22px; margin-right:8px;
+    border-radius:50%; background:#EAF1FD; color:var(--blue); font-style:normal; font-size:12px; vertical-align:-4px;
+  }
+  .kst .modhead { margin:28px 4px 12px; display:flex; align-items:baseline; justify-content:space-between; gap:12px; }
+  .kst .modhead h2 {
+    font-family:'PT Serif',Georgia,serif; font-size:22px; margin:0; text-transform:uppercase; letter-spacing:.03em;
+    background:linear-gradient(180deg,#8E3F24,#B4532F 50%,#C9764B);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .kst .modhead span { color:var(--muted); font-size:13px; }
+  .kst .module {
+    background:#fff; border:1px solid var(--line); border-radius:26px; margin-bottom:12px;
+    box-shadow:inset 0 18px 22px -20px rgba(34,37,43,.16);
+  }
+  .kst .module.open { border-color:#D5E2F8; box-shadow:0 24px 50px -42px rgba(35,104,214,.55); }
+  .kst .mbar { display:flex; gap:16px; align-items:flex-start; padding:18px 18px 16px; }
+  .kst .num {
+    flex:none; width:46px; height:46px; border-radius:15px; display:grid; place-items:center;
+    font-family:'PT Serif',Georgia,serif; font-weight:700; font-size:18px; color:#fff;
+    background:linear-gradient(160deg,#D08559,#B4532F,#8E3F24);
+  }
+  .kst .module.shut .num { background:#F3F5F8; color:var(--muted); }
+  .kst .mbar h3 { margin:2px 0 4px; font-size:17.5px; line-height:1.3; }
+  .kst .meta { color:var(--muted); font-size:13.5px; }
+  .kst .e { height:2px; width:42px; border-radius:2px; margin:8px 0 6px;
+    background:linear-gradient(90deg,var(--blue),rgba(35,104,214,0)); }
+  .kst .lessons { padding:0 12px 14px 78px; }
+  .kst .lesson {
+    border:1px solid var(--line); border-radius:18px; background:#fff; margin-bottom:8px; overflow:hidden;
+  }
+  .kst .lesson.on { border-color:#D5E2F8; background:
+    radial-gradient(420px 120px at 100% 0%, #E6EEFB 0%, rgba(230,238,251,0) 70%),
+    radial-gradient(320px 120px at 0% 100%, #F8ECE5 0%, rgba(248,236,229,0) 72%),
+    #FBFCFE; }
+  .kst .lrow { display:flex; gap:12px; align-items:flex-start; padding:13px 14px; }
+  .kst .ln {
+    flex:none; width:28px; height:28px; border-radius:50%; display:grid; place-items:center;
+    background:#FBEFE9; color:var(--terra); font-weight:700; font-size:13px; margin-top:1px;
+  }
+  .kst .lt { font-weight:650; font-size:15px; line-height:1.35; }
+  .kst .lh { margin-left:auto; flex:none; color:var(--muted); font-size:13px; font-weight:600; padding-top:2px; }
+  .kst .videos { margin:0 12px 12px 54px; display:grid; gap:6px; }
+  .kst .video {
+    display:flex; align-items:center; gap:10px; background:#fff; border:1px solid var(--line);
+    border-radius:12px; padding:9px 12px; font-size:14px; font-weight:600;
+  }
+  .kst .play {
+    width:26px; height:26px; border-radius:50%; flex:none; display:grid; place-items:center;
+    background:linear-gradient(135deg,var(--blue2),var(--blue)); color:#fff;
+  }
+  .kst .play svg { width:11px; height:11px; margin-left:1px; }
+  .kst .hint { margin:0 12px 12px 54px; color:var(--muted); font-size:12.5px; }
+  .kst .foot {
+    display:grid; grid-template-columns:repeat(3,1fr); gap:8px; padding:4px 12px 16px 78px;
+  }
+  .kst .chip {
+    background:#FBFCFE; border:1px solid var(--line); border-radius:16px; padding:12px 14px;
+  }
+  .kst .chip b { display:block; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--blue); margin-bottom:4px; }
+  .kst .chip span { font-size:14px; font-weight:600; line-height:1.35; }
+  .kst .end {
+    margin-top:16px; background:#fff; border:1px solid var(--line); border-radius:22px; padding:16px 18px;
+    color:var(--muted); font-size:14px;
+  }
+  .kst .end b { color:var(--ink); }
+  @media (max-width:720px) {
+    .kst .lessons, .kst .foot { padding-left:12px; }
+    .kst .foot { grid-template-columns:1fr; }
+    .kst .hero { padding:24px 18px 20px; }
+    .kst .top { align-items:flex-start; }
+    .kst .lh { display:none; }
+  }
+</style>
+</head>
+<body>
+<div class="kst">
+  <div class="page">
+    <div class="top">
+      <div class="brand">
+        <div class="mark"></div>
+        <div>
+          <b>Академия</b>
+          <span>краткосрочной психотерапии</span>
+        </div>
+      </div>
+      <div class="pill">Кабинет курса</div>
+    </div>
+
+    <section class="hero">
+      <div class="in">
+        <div class="eyebrow">Уровень 1</div>
+        <h1>Краткосрочная терапия методом ДПДГ</h1>
+        <div class="sub">Базовый уровень. Практик</div>
+        <div class="facts">
+          <div class="fact"><i>4</i>модуля</div>
+          <div class="fact"><i>154</i>академических часа</div>
+          <div class="fact"><i>✓</i>теория, практика, тест</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modhead">
+      <h2>Программа уровня</h2>
+      <span>Модуль 1 открыт</span>
+    </div>
+
+    <article class="module open">
+      <div class="mbar">
+        <div class="num">01</div>
+        <div>
+          <div class="e"></div>
+          <h3>Введение в краткосрочную психотерапию и метод ДПДГ</h3>
+          <div class="meta">6 уроков · теория 30 ак. часов · практика 15 ак. часов</div>
+        </div>
+      </div>
+      <div class="lessons">
+        <div class="lesson on">
+          <div class="lrow">
+            <div class="ln">1</div>
+            <div class="lt">Введение, организация обучения, история краткосрочной психотерапии, обзор исследований</div>
+            <div class="lh">5 ак. ч.</div>
+          </div>
+          <div class="videos">
+            <div class="video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l8-4.5z" fill="currentColor"/></svg></span>Видео 1</div>
+            <div class="video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l8-4.5z" fill="currentColor"/></svg></span>Видео 2</div>
+            <div class="video"><span class="play"><svg viewBox="0 0 12 12"><path d="M3 1.5v9l8-4.5z" fill="currentColor"/></svg></span>Видео 3</div>
+          </div>
+          <div class="hint">Пример. В программе названия видео ещё нет. Так урок раскрывается, если записей несколько.</div>
+        </div>
+        <div class="lesson">
+          <div class="lrow">
+            <div class="ln">2</div>
+            <div class="lt">Виды кратких и долгих методов работы, показания, противопоказания, сравнительный анализ эффективности</div>
+            <div class="lh">5 ак. ч.</div>
+          </div>
+        </div>
+        <div class="lesson">
+          <div class="lrow">
+            <div class="ln">3</div>
+            <div class="lt">Теория метода ДПДГ, научная обоснованность</div>
+            <div class="lh">5 ак. ч.</div>
+          </div>
+        </div>
+        <div class="lesson">
+          <div class="lrow">
+            <div class="ln">4</div>
+            <div class="lt">Развитие и углубление метода: механизмы нейрофизиологии и нейробиологии мозга, нервной системы при ДПДГ</div>
+            <div class="lh">5 ак. ч.</div>
+          </div>
+        </div>
+        <div class="lesson">
+          <div class="lrow">
+            <div class="ln">5</div>
+            <div class="lt">Основы позиции терапевта: ролевая модель психолога и терапевта, ролевая модель клиента, основы безопасности процесса терапии</div>
+            <div class="lh">5 ак. ч.</div>
+          </div>
+        </div>
+        <div class="lesson">
+          <div class="lrow">
+            <div class="ln">6</div>
+            <div class="lt">Эволюционная психология: базовая классификация эмоций, трёхуровневая система, виды и причины психологических конфликтов и психологических защит</div>
+            <div class="lh">5 ак. ч.</div>
+          </div>
+        </div>
+      </div>
+      <div class="foot">
+        <div class="chip"><b>Практика</b><span>Совместная работа, 15 ак. часов</span></div>
+        <div class="chip"><b>Контроль</b><span>Проверка знаний: тест</span></div>
+        <div class="chip"><b>Созвон</b><span>15 декабря 2026, 14:00 мск</span></div>
+      </div>
+    </article>
+
+    <article class="module shut">
+      <div class="mbar">
+        <div class="num">02</div>
+        <div>
+          <h3>Диагностика запроса, динамика образования психологических травм, работа с травмой</h3>
+          <div class="meta">8 уроков · теория 45 ак. часов · практика 12 ак. часов · супервизия · тест</div>
+        </div>
+      </div>
+    </article>
+    <article class="module shut">
+      <div class="mbar">
+        <div class="num">03</div>
+        <div>
+          <h3>Особенности ДПДГ-терапии в краткосрочном подходе. Основные протоколы работы</h3>
+          <div class="meta">6 уроков · теория 30 ак. часов · практика 12 ак. часов · супервизия · тест</div>
+        </div>
+      </div>
+    </article>
+    <article class="module shut">
+      <div class="mbar">
+        <div class="num">04</div>
+        <div>
+          <h3>Основы уверенной частной практики</h3>
+          <div class="meta">5 уроков · теория 10 ак. часов · тест</div>
+        </div>
+      </div>
+    </article>
+
+    <div class="end"><b>Итог уровня.</b> Тест и сессия с клиентом. Это экран программы, не продающая страница.</div>
+  </div>
+</div>
+</body>
+</html>
